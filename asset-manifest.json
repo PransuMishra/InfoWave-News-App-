@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/InfoWave-News-App-/static/css/main.dc4d6ff2.css",
+    "main.js": "/InfoWave-News-App-/static/js/main.23c9b753.js",
+    "static/js/453.f59e58e5.chunk.js": "/InfoWave-News-App-/static/js/453.f59e58e5.chunk.js",
+    "index.html": "/InfoWave-News-App-/index.html",
+    "main.dc4d6ff2.css.map": "/InfoWave-News-App-/static/css/main.dc4d6ff2.css.map",
+    "main.23c9b753.js.map": "/InfoWave-News-App-/static/js/main.23c9b753.js.map",
+    "453.f59e58e5.chunk.js.map": "/InfoWave-News-App-/static/js/453.f59e58e5.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.dc4d6ff2.css",
+    "static/js/main.23c9b753.js"
+  ]
+}
